@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Blog - Tech & Design Insights</title>
+    <meta name="description" content="A personal blog sharing thoughts on web development, design, and technology">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📝</text></svg>">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="container">
+                <h1 class="logo"><a href="index.html">My Blog</a></h1>
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Welcome to My Blog</h2>
+                    <p class="hero-subtitle">Sharing thoughts, ideas, and stories about technology, design, and development</p>
+                    <div class="hero-buttons">
+                        <a href="#blog" class="btn btn-primary">Read Blog</a>
+                        <a href="#about" class="btn btn-secondary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="categories" class="categories">
+            <div class="container">
+                <h2>Browse by Category</h2>
+                <div class="category-grid">
+                    <div class="category-card">
+                        <div class="category-icon">💻</div>
+                        <h3>Web Development</h3>
+                        <p>HTML, CSS, JavaScript, and modern frameworks</p>
+                        <span class="post-count">12 posts</span>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">🎨</div>
+                        <h3>Design</h3>
+                        <p>UI/UX design, typography, and visual principles</p>
+                        <span class="post-count">8 posts</span>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">⚙️</div>
+                        <h3>Tools & Tech</h3>
+                        <p>Development tools, editors, and productivity</p>
+                        <span class="post-count">15 posts</span>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">📚</div>
+                        <h3>Tutorials</h3>
+                        <p>Step-by-step guides and how-to articles</p>
+                        <span class="post-count">20 posts</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="blog" class="blog-posts">
+            <div class="container">
+                <h2>Latest Posts</h2>
+                <div class="posts-grid">
+                    <article class="post">
+                        <div class="post-image">
+                            <span class="category-tag">Web Development</span>
+                        </div>
+                        <div class="post-content">
+                            <h3>Getting Started with Web Development</h3>
+                            <p class="post-meta">
+                                <span class="date">📅 April 29, 2026</span>
+                                <span class="author">👤 Admin</span>
+                            </p>
+                            <p>Web development is an exciting journey that starts with HTML, CSS, and JavaScript. In this post, we'll explore the fundamentals of building modern websites...</p>
+                            <a href="#" class="read-more">Read More →</a>
+                        </div>
+                    </article>
+
+                    <article class="post">
+                        <div class="post-image">
+                            <span class="category-tag">Design</span>
+                        </div>
+                        <div class="post-content">
+                            <h3>The Art of Clean Code</h3>
+                            <p class="post-meta">
+                                <span class="date">📅 April 25, 2026</span>
+                                <span class="author">👤 Admin</span>
+                            </p>
+                            <p>Writing clean, maintainable code is both an art and a science. Learn the best practices that will help you write code that's easy to read and maintain...</p>
+                            <a href="#" class="read-more">Read More →</a>
+                        </div>
+                    </article>
+
+                    <article class="post">
+                        <div class="post-image">
+                            <span class="category-tag">Tutorials</span>
+                        </div>
+                        <div class="post-content">
+                            <h3>Design Principles for Beginners</h3>
+                            <p class="post-meta">
+                                <span class="date">📅 April 20, 2026</span>
+                                <span class="author">👤 Admin</span>
+                            </p>
+                            <p>Good design is invisible. Discover the fundamental principles that will help you create beautiful and functional user interfaces...</p>
+                            <a href="#" class="read-more">Read More →</a>
+                        </div>
+                    </article>
+
+                    <article class="post">
+                        <div class="post-image">
+                            <span class="category-tag">Tools & Tech</span>
+                        </div>
+                        <div class="post-content">
+                            <h3>Building Your First React App</h3>
+                            <p class="post-meta">
+                                <span class="date">📅 April 15, 2026</span>
+                                <span class="author">👤 Admin</span>
+                            </p>
+                            <p>React is one of the most popular JavaScript libraries. Learn how to set up your first React application from scratch...</p>
+                            <a href="#" class="read-more">Read More →</a>
+                        </div>
+                    </article>
+
+                    <article class="post">
+                        <div class="post-image">
+                            <span class="category-tag">Web Development</span>
+                        </div>
+                        <div class="post-content">
+                            <h3>Understanding CSS Grid Layout</h3>
+                            <p class="post-meta">
+                                <span class="date">📅 April 10, 2026</span>
+                                <span class="author">👤 Admin</span>
+                            </p>
+                            <p>CSS Grid is a powerful layout system that allows you to create complex, responsive designs with ease...</p>
+                            <a href="#" class="read-more">Read More →</a>
+                        </div>
+                    </article>
+
+                    <article class="post">
+                        <div class="post-image">
+                            <span class="category-tag">Design</span>
+                        </div>
+                        <div class="post-content">
+                            <h3>Color Theory for Developers</h3>
+                            <p class="post-meta">
+                                <span class="date">📅 April 5, 2026</span>
+                                <span class="author">👤 Admin</span>
+                            </p>
+                            <p>Understanding color theory can dramatically improve your designs. Learn how to use colors effectively...</p>
+                            <a href="#" class="read-more">Read More →</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="newsletter" class="newsletter">
+            <div class="container">
+                <div class="newsletter-content">
+                    <h2>Subscribe to My Newsletter</h2>
+                    <p>Get the latest posts delivered right to your inbox. No spam, just quality content.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email address" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2>About Me</h2>
+                <div class="about-content">
+                    <div class="about-image">
+                        <div class="avatar">👨‍💻</div>
+                    </div>
+                    <div class="about-text">
+                        <p>Hi! I'm a passionate blogger and web developer sharing insights on technology, design, and development. With over 5 years of experience in the field, I document my learning journey and share useful tips with the community.</p>
+                        <p>My goal is to make web development accessible to everyone through clear, concise tutorials and articles. When I'm not blogging, you can find me exploring new technologies or contributing to open-source projects.</p>
+                        <div class="social-links">
+                            <a href="#" aria-label="Twitter">🐦</a>
+                            <a href="#" aria-label="GitHub">🐙</a>
+                            <a href="#" aria-label="LinkedIn">💼</a>
+                            <a href="#" aria-label="Email">📧</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Get In Touch</h2>
+                <div class="contact-content">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="What's this about?">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        <p><strong>Email:</strong> hello@myblog.com</p>
+                        <p><strong>Location:</strong> San Francisco, CA</p>
+                        <p><strong>Response Time:</strong> Within 24 hours</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>My Blog</h4>
+                    <p>Sharing knowledge and experiences in web development and design.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#">Web Development</a></li>
+                        <li><a href="#">Design</a></li>
+                        <li><a href="#">Tutorials</a></li>
+                        <li><a href="#">Tools & Tech</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 My Blog. All rights reserved.</p>
+                <p>Made with ❤️ and ☕</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
