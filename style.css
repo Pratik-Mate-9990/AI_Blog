@@ -138,6 +138,68 @@ nav .container {
     background-clip: text;
 }
 
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* ---------- Search Bar ---------- */
+.search-container {
+    position: relative;
+}
+
+.search-toggle {
+    background: none;
+    border: none;
+    font-size: 1.25rem;
+    cursor: pointer;
+    padding: 0.5rem;
+    transition: var(--transition);
+}
+
+.search-toggle:hover {
+    transform: scale(1.1);
+}
+
+.search-form {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    display: flex;
+    background: white;
+    border-radius: 50px;
+    box-shadow: var(--shadow-md);
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: var(--transition);
+    z-index: 100;
+}
+
+.search-form.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(10px);
+}
+
+.search-form input {
+    padding: 10px 16px;
+    border: none;
+    outline: none;
+    font-size: 0.9rem;
+    min-width: 200px;
+}
+
+.search-form button {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    border: none;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
 .menu-toggle {
     display: none;
     flex-direction: column;
@@ -436,6 +498,33 @@ nav .container {
 
 .read-more:hover {
     gap: 0.75rem;
+}
+
+/* ---------- Posts Filter ---------- */
+.posts-filter {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 2.5rem;
+}
+
+.filter-btn {
+    padding: 10px 24px;
+    border: 2px solid var(--primary-color);
+    background: transparent;
+    color: var(--primary-color);
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    border-color: transparent;
 }
 
 /* ---------- Newsletter Section ---------- */

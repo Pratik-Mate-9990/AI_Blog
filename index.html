@@ -13,11 +13,22 @@
         <nav>
             <div class="container">
                 <h1 class="logo"><a href="index.html">My Blog</a></h1>
-                <button class="menu-toggle" aria-label="Toggle menu">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
+                <div class="header-right">
+                    <div class="search-container">
+                        <button class="search-toggle" aria-label="Toggle search">
+                            <span>🔍</span>
+                        </button>
+                        <form class="search-form">
+                            <input type="search" placeholder="Search posts...">
+                            <button type="submit">🔍</button>
+                        </form>
+                    </div>
+                    <button class="menu-toggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
                 <ul class="nav-links">
                     <li><a href="#home">Home</a></li>
                     <li><a href="#blog">Blog</a></li>
@@ -78,8 +89,15 @@
         <section id="blog" class="blog-posts">
             <div class="container">
                 <h2>Latest Posts</h2>
+                <div class="posts-filter">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web">Web Development</button>
+                    <button class="filter-btn" data-filter="design">Design</button>
+                    <button class="filter-btn" data-filter="tutorials">Tutorials</button>
+                    <button class="filter-btn" data-filter="tools">Tools & Tech</button>
+                </div>
                 <div class="posts-grid">
-                    <article class="post">
+                    <article class="post" data-category="web">
                         <div class="post-image">
                             <span class="category-tag">Web Development</span>
                         </div>
@@ -94,7 +112,7 @@
                         </div>
                     </article>
 
-                    <article class="post">
+                    <article class="post" data-category="design">
                         <div class="post-image">
                             <span class="category-tag">Design</span>
                         </div>
@@ -109,7 +127,7 @@
                         </div>
                     </article>
 
-                    <article class="post">
+                    <article class="post" data-category="tutorials">
                         <div class="post-image">
                             <span class="category-tag">Tutorials</span>
                         </div>
@@ -124,7 +142,7 @@
                         </div>
                     </article>
 
-                    <article class="post">
+                    <article class="post" data-category="tools">
                         <div class="post-image">
                             <span class="category-tag">Tools & Tech</span>
                         </div>
@@ -139,7 +157,7 @@
                         </div>
                     </article>
 
-                    <article class="post">
+                    <article class="post" data-category="web">
                         <div class="post-image">
                             <span class="category-tag">Web Development</span>
                         </div>
@@ -154,7 +172,7 @@
                         </div>
                     </article>
 
-                    <article class="post">
+                    <article class="post" data-category="design">
                         <div class="post-image">
                             <span class="category-tag">Design</span>
                         </div>
@@ -272,5 +290,54 @@
             </div>
         </div>
     </footer>
+    <script>
+        // Search toggle
+        const searchToggle = document.querySelector('.search-toggle');
+        const searchForm = document.querySelector('.search-form');
+        
+        searchToggle.addEventListener('click', () => {
+            searchForm.classList.toggle('active');
+            searchForm.querySelector('input').focus();
+        });
+
+        // Menu toggle for mobile
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // Post filter functionality
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const posts = document.querySelectorAll('.post');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterBtns.forEach(b => b.classList.remove('active'));
+                // Add active class to clicked button
+                btn.classList.add('active');
+
+                const filter = btn.dataset.filter;
+
+                posts.forEach(post => {
+                    if (filter === 'all' || post.dataset.category === filter) {
+                        post.style.display = 'block';
+                        setTimeout(() => {
+                            post.style.opacity = '1';
+                            post.style.transform = 'scale(1)';
+                        }, 10);
+                    } else {
+                        post.style.opacity = '0';
+                        post.style.transform = 'scale(0.8)';
+                        setTimeout(() => {
+                            post.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+        });
+    </script>
 </body>
 </html>
